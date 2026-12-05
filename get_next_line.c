@@ -148,7 +148,9 @@ char	*get_next_line(int fd)
 //#include <fcntl.h>
 //#include <stdio.h> 
 
-/*// Premiere version de main : to run against keyboard
+/*
+
+// Premiere version de main : to run against keyboard
 int main(void)
 {
 	int		fd;
@@ -171,7 +173,9 @@ int main(void)
 	return (0);
 }*/
 
-/*// Deuxieme version de main : to run against a .txt file
+/*
+
+// Deuxieme version de main : to run against a .txt file
 int	main(int argc, char **argv)
 {
 	int		fd;
